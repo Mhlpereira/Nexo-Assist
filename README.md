@@ -1,5 +1,7 @@
 # Nexo Assist
 
+**Português** · [English](README.en.md)
+
 Agent de atendimento do service desk de TI da Nexo. O funcionário descreve o problema em um chat; o agent consulta os chamados dele, busca na central de ajuda, abre ou complementa chamados (sempre com rascunho e confirmação) e chama um analista quando precisa. O analista acompanha tudo em um console, assume a conversa com o agent pausado e devolve ou encerra.
 
 A peça central é a **transparência**: acima de cada resposta aparecem as ações executadas ("consultou seus chamados", "classificou a prioridade") e o botão **Por quê?** abre o raciocínio completo do turno — o que foi entendido, com que confiança, qual decisão, quais regras do service desk se aplicaram, cada ação com entrada/saída/tempo/tentativas e os guardrails acionados.
